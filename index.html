@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OB Electrical | Premium Electrical Solutions</title>
+    <meta name="description" content="High-end electrical solutions, rewires, LED lighting, and emergency call-outs. Precision and reliability by OB Electrical.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+    <!-- 1. Premium Header / Navigation -->
+    <header class="header sticky" id="header">
+        <div class="container header-container">
+            <a href="#" class="logo-link">
+                <img src="assets/logo.svg" alt="OB Electrical Logo" class="logo">
+            </a>
+            
+            <button class="mobile-menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+
+            <nav class="nav" id="primary-navigation">
+                <ul class="nav-list">
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#process" class="nav-link">Process</a></li>
+                    <li><a href="#results" class="nav-link">Work</a></li>
+                    <li><a href="#faq" class="nav-link">FAQ</a></li>
+                    <li><a href="#contact" class="btn btn-outline btn-nav">Request Quote</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- 2. Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-bg">
+                <img src="assets/hero_bg.png" alt="Cinematic electrical work" class="hero-img">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="container hero-content">
+                <p class="subheading slide-up">PREMIUM RESIDENTIAL & COMMERCIAL</p>
+                <h1 class="fade-in-up">Mastering The Flow <br>Of Electricity.</h1>
+                <p class="hero-description fade-in-up delay-1">Flawless electrical installations, architectural lighting, and precision fault finding for high-end properties.</p>
+                <div class="hero-actions fade-in-up delay-2">
+                    <a href="#contact" class="btn btn-primary">Request a Quote</a>
+                    <a href="#services" class="btn btn-outline-light">Explore Services</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Marquee -->
+        <div class="marquee-wrapper">
+            <div class="marquee-content">
+                <span>High-End Residential</span> • <span>Commercial Infrastructure</span> • <span>Architectural Lighting</span> • <span>Precision Fault Finding</span> • <span>Bespoke Installations</span> • <span>High-End Residential</span> • <span>Commercial Infrastructure</span> • <span>Architectural Lighting</span> • <span>Precision Fault Finding</span> • <span>Bespoke Installations</span>
+            </div>
+        </div>
+
+        <!-- 3. Trust / Big Visual Statement -->
+        <section class="trust-statement section-padding bg-grid">
+            <div class="container">
+                <h2 class="big-statement reveal-text">Precision Electrical Solutions.</h2>
+                <p class="statement-sub reveal-text">Uncompromising quality. Immaculate finish.</p>
+            </div>
+        </section>
+
+        <!-- 4. Services Section -->
+        <section class="services section-padding bg-dark text-white" id="services">
+            <div class="container">
+                <div class="section-header text-center stagger-item">
+                    <p class="subheading">OUR EXPERTISE</p>
+                    <h2 class="section-title">Specialized Services</h2>
+                </div>
+                
+                <div class="services-grid">
+                    <div class="service-card stagger-item">
+                        <div class="service-image">
+                            <img src="assets/service_rewire.png" alt="Rewires">
+                        </div>
+                        <div class="service-content">
+                            <div class="service-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                            </div>
+                            <h3>Rewires (1st & 2nd Fix)</h3>
+                            <p>Complete structural rewiring designed for longevity and absolute safety. From the initial layout planning to the final pristine finish, our execution is flawless.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="service-card stagger-item">
+                        <div class="service-image">
+                            <img src="assets/service_fault.png" alt="Fault Finding">
+                        </div>
+                        <div class="service-content">
+                            <div class="service-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+                            </div>
+                            <h3>Fault Finding</h3>
+                            <p>Advanced diagnostic troubleshooting to identify and isolate electrical hazards. We restore your power safely with surgical precision.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="service-card stagger-item">
+                        <div class="service-image">
+                            <img src="assets/service_led.png" alt="LED Lighting">
+                        </div>
+                        <div class="service-content">
+                            <div class="service-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+                            </div>
+                            <h3>LED Lighting & Upgrades</h3>
+                            <p>Bespoke architectural lighting design that transforms spaces. Energy-efficient LED installations tailored to your interior aesthetics.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="service-card stagger-item">
+                        <div class="service-image">
+                            <img src="assets/service_fuseboard.png" alt="Fuse Board">
+                        </div>
+                        <div class="service-content">
+                            <div class="service-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.27 6.96L12 12.01l8.73-5.05M12 22.08V12"/></svg>
+                            </div>
+                            <h3>Fuse Board Installations</h3>
+                            <p>Upgrading your consumer unit to modern regulations. Providing the ultimate peace of mind with integrated surge protection and RCDs.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="service-card stagger-item">
+                        <div class="service-image">
+                            <img src="assets/service_emergency.png" alt="Emergency">
+                        </div>
+                        <div class="service-content">
+                            <div class="service-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m13 2-2 2.5-4-1 3 8-5 1 9 9.5 2-2.5 4 1-3-8 5-1-9-9.5z"/></svg>
+                            </div>
+                            <h3>Emergency Call Outs</h3>
+                            <p>24/7 rapid response deployment for critical electrical failures. Immediate hazardous condition containment and resolution.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Why Choose Us -->
+        <section class="why-choose section-padding">
+            <div class="container grid-2-col align-center">
+                <div class="why-content stagger-item">
+                    <p class="subheading">THE OB DIFFERENCE</p>
+                    <h2 class="section-title">Built on Reliability & High-End Finish.</h2>
+                    <p>We don't just wire homes; we engineer electrical infrastructures that last a lifetime. Every cable is meticulously routed, every fixture flawlessly mounted.</p>
+                    <ul class="feature-list">
+                        <li><span>✔</span> Uncompromising Safety Standards</li>
+                        <li><span>✔</span> Clean, Minimalist Aesthetic</li>
+                        <li><span>✔</span> Absolute Precision in Every Detail</li>
+                        <li><span>✔</span> Elite Customer Communication</li>
+                    </ul>
+                </div>
+                <div class="why-image stagger-item">
+                    <div class="image-wrapper offset-border">
+                        <!-- Re-using hero image as fallback for now or another abstract -->
+                        <img src="assets/hero_bg.png" alt="Precision electrical finish">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Process / How It Works -->
+        <section class="process section-padding bg-light bg-grid" id="process">
+            <div class="container">
+                <div class="section-header text-center stagger-item">
+                    <p class="subheading">OUR METHODOLOGY</p>
+                    <h2 class="section-title">How We Work</h2>
+                </div>
+                <div class="process-steps">
+                    <div class="step stagger-item">
+                        <div class="step-number">01</div>
+                        <h3>Consultation</h3>
+                        <p>We assess your requirements, ensuring a tailored approach to your property's electrical needs.</p>
+                    </div>
+                    <div class="step stagger-item">
+                        <div class="step-number">02</div>
+                        <h3>Design & Plan</h3>
+                        <p>Meticulous planning of circuits, load balancing, and aesthetic fixture placements.</p>
+                    </div>
+                    <div class="step stagger-item">
+                        <div class="step-number">03</div>
+                        <h3>Execution</h3>
+                        <p>Flawless installation with minimal disruption and maximum attention to detail.</p>
+                    </div>
+                    <div class="step stagger-item">
+                        <div class="step-number">04</div>
+                        <h3>Handover</h3>
+                        <p>Thorough testing, certification, and a walkthrough of your upgraded systems.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Results / Gallery / Proof Section -->
+        <section class="gallery section-padding bg-dark text-white" id="results">
+            <div class="container">
+                <div class="section-header stagger-item">
+                    <p class="subheading">OUR WORK</p>
+                    <h2 class="section-title">Immaculate Execution</h2>
+                </div>
+                <div class="gallery-grid">
+                    <div class="gallery-item stagger-item">
+                        <img src="assets/led_pathway.png" alt="LED exterior pathway lighting">
+                        <div class="gallery-caption">
+                            <h4>Architectural LED Integration</h4>
+                            <p>Exterior Pathway Lighting</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="assets/wiring_progress.png" alt="Interior renovation wiring progress">
+                        <div class="gallery-caption">
+                            <h4>1st Fix Excellence</h4>
+                            <p>Precision cable management in residential renovation.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Stats / Trust Indicators -->
+        <section class="stats section-padding border-bottom">
+            <div class="container stats-container">
+                <div class="stat-item stagger-item">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">Safety Compliant</span>
+                </div>
+                <div class="stat-item stagger-item">
+                    <span class="stat-number">24/7</span>
+                    <span class="stat-label">Emergency Support</span>
+                </div>
+                <div class="stat-item stagger-item">
+                    <span class="stat-number">NICEIC</span>
+                    <span class="stat-label">Approved Standards</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. Reviews / Testimonials -->
+        <section class="reviews section-padding bg-light bg-grid">
+            <div class="container text-center">
+                <p class="subheading text-center stagger-item">CLIENT FEEDBACK</p>
+                <h2 class="section-title stagger-item">What They Say</h2>
+                <div class="testimonial stagger-item">
+                    <div class="quote-icon">"</div>
+                    <p class="review-text">"The level of precision and cleanliness OB Electrical brought to our renovation was unmatched. True perfectionists."</p>
+                    <p class="review-author">— Sarah Jenkins, High-End Residential Client</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. FAQ -->
+        <section class="faq section-padding" id="faq">
+            <div class="container faq-container">
+                <div class="section-header text-center stagger-item">
+                    <p class="subheading">KNOWLEDGE BASE</p>
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                </div>
+                <div class="faq-list stagger-item">
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            What areas do you serve?
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <div class="faq-answer-inner">
+                                <p>We primarily serve high-end residential and commercial properties across the local region and surrounding areas. Contact us for specific project locations and availability.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            What are your business hours?
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <div class="faq-answer-inner">
+                                <p>Our standard operational hours are Monday to Friday, 8:00 AM - 6:00 PM. However, we offer rapid 24/7 emergency response for urgent electrical hazards.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            Do you provide emergency call-outs?
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <div class="faq-answer-inner">
+                                <p>Yes, we offer emergency call-out services. Please contact us directly at 07449 463799 for immediate assistance.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 11. Final CTA / Lead Capture Form -->
+        <section class="cta section-padding bg-dark text-white" id="contact">
+            <div class="container cta-container grid-2-col">
+                <div class="cta-info stagger-item">
+                    <p class="subheading">GET IN TOUCH</p>
+                    <h2 class="section-title">Book a Consultation.</h2>
+                    <p>Elevate your property's electrical standard. Contact us to discuss your project requirements.</p>
+                    
+                    <div class="contact-details">
+                        <a href="tel:07449463799" class="contact-link">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            07449 463799
+                        </a>
+                        <a href="mailto:OB.ELECTRICAL53@GMAIL.COM" class="contact-link">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            OB.ELECTRICAL53@GMAIL.COM
+                        </a>
+                        <a href="https://instagram.com/ob.electrical53" target="_blank" rel="noopener noreferrer" class="contact-link">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                            @ob.electrical53
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="cta-form-container stagger-item">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="07123 456789">
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Service Required</label>
+                            <select id="service" name="service" required>
+                                <option value="" disabled selected>Select a service</option>
+                                <option value="rewire">Rewire</option>
+                                <option value="fault-finding">Fault Finding</option>
+                                <option value="led-lighting">LED Lighting & Upgrades</option>
+                                <option value="fuse-board">Fuse Board Installation</option>
+                                <option value="emergency">Emergency Call Out</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Project Details</label>
+                            <textarea id="message" name="message" rows="4" required placeholder="Briefly describe your requirements..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Request Quote</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 12. Footer -->
+    <footer class="footer bg-black text-white">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <img src="assets/logo.svg" alt="OB Electrical Logo" class="footer-logo">
+                <p class="footer-desc">High-end electrical solutions tailored for residential and commercial excellence.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#process">Process</a></li>
+                    <li><a href="#results">Gallery</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <ul>
+                    <li>07449 463799</li>
+                    <li>OB.ELECTRICAL53@GMAIL.COM</li>
+                    <li>@ob.electrical53</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container text-center">
+                <p>&copy; <script>document.write(new Date().getFullYear())</script> OB Electrical. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
